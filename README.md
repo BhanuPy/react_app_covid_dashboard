@@ -1,6 +1,6 @@
 # React COVID Dashboard
 ![COVID Dashboard Screenshot](public/preview.png)
-This is a React-based COVID-19 dashboard application built as part of the **Build a COVID dashboard with React** course using IBM Cloud IDE tools.
+This is a React-based COVID-19 dashboard application built on learning purpose.
 
 ## Overview
 
@@ -23,7 +23,7 @@ The app fetches and displays COVID-19 summary and timeseries data for multiple c
 
 ### Prerequisites
 
-- Node.js and npm installed (Cloud IDE comes preconfigured)
+- Node.js and npm installed
 - Internet connection to fetch data from public API
 
 ### Installation
@@ -57,7 +57,7 @@ Notes
 Troubleshooting
 
     If you encounter CORS or network errors, ensure your internet connection is stable
-    Clear browser cache or restart the Cloud IDE if the app fails to load
+    Clear browser cache if the app fails to load
     Use the browser console for debugging errors
 
 Resources
@@ -66,4 +66,3 @@ Resources
     Chart.js Documentation
     disease.sh API Documentation
 
-This project was developed using IBM Cloud IDE tools as part of the Build a COVID dashboard with React course.
