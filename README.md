@@ -1,5 +1,5 @@
 # React COVID Dashboard
-
+![COVID Dashboard Screenshot](public/preview.png)
 This is a React-based COVID-19 dashboard application built as part of the **Build a COVID dashboard with React** course using IBM Cloud IDE tools.
 
 ## Overview
